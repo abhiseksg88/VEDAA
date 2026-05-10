@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+bun.lockb
+
+# Build outputs (only top-level dist/build dirs; don't match app/build/ etc.)
+.next/
+out/
+/dist/
+/build/
+*.tsbuildinfo
+
+# Env / secrets — never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+service-account*.json
+gha-creds-*.json
+
+# Local DB / runtime state
+.vedaa/
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+runs.db*
+
+# Tarballs we shuffle to Cloud Shell
+*.tar.gz
+*.tgz
+
+# Local project worktrees (per-tenant scaffolds)
+forgeos-projects/
+vedaa-projects/
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Logs
+*.log
+logs/
+
+# Cloud Build / deploy artifacts
+vedaa-deploy/
+vedaa-control-plane/
+
+# Test / coverage
+coverage/
+.nyc_output/

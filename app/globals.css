@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  font-family: "Inter Tight", -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #FCFAF7;
+  color: #1F2421;
+}
+
+body {
+  min-height: 100vh;
+  background-image:
+    radial-gradient(circle at 25% 20%, rgba(92, 135, 112, 0.018) 0%, transparent 50%),
+    radial-gradient(circle at 75% 75%, rgba(31, 36, 33, 0.015) 0%, transparent 50%);
+}
+
+::selection {
+  background: #E8F0EA;
+  color: #1F2421;
+}
+
+/* Hairline border helpers used everywhere */
+.border-hairline { border: 1px solid #E8E2D8; }
+.border-b-hairline { border-bottom: 1px solid #E8E2D8; }
+.border-t-hairline { border-top: 1px solid #E8E2D8; }
+.border-r-hairline { border-right: 1px solid #E8E2D8; }
+.border-l-hairline { border-left: 1px solid #E8E2D8; }
+
+.tracking-caps { letter-spacing: 0.08em; }
+
+/* Tag for log lines */
+.log-line {
+  font-family: "JetBrains Mono", "SF Mono", monospace;
+  font-size: 12px;
+  line-height: 1.6;
+  padding: 2px 12px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.log-stdout { color: #4A5350; }
+.log-stderr { color: #A0524D; }
+.log-info { color: #5C8770; }
+.log-error { color: #A0524D; font-weight: 500; }
+.log-tool { color: #7A8482; }
+
+/* Code viewer: wraps shiki's <pre><code>...</code></pre> output */
+.vedaa-code-viewer {
+  font-family: "JetBrains Mono", "SF Mono", "Menlo", monospace;
+  font-size: 13px;
+  line-height: 1.65;
+}
+.vedaa-code-viewer pre {
+  margin: 0;
+  padding: 16px 24px;
+  background-color: transparent !important;
+  white-space: pre;
+  overflow-x: auto;
+  min-height: 100%;
+}
+.vedaa-code-viewer code {
+  font-family: inherit;
+}
+/* Override shiki's default theme background — we keep our paper bg */
+.vedaa-code-viewer .shiki {
+  background-color: transparent !important;
+}
+/* Plain fallback when shiki couldn't highlight */
+.vedaa-plain {
+  margin: 0;
+  padding: 16px 24px;
+  font-family: "JetBrains Mono", "SF Mono", "Menlo", monospace;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #1F2421;
+  white-space: pre;
+  overflow-x: auto;
+}

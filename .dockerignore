@@ -1,0 +1,12 @@
+node_modules
+.next
+.git
+.env*
+!.env.example
+*.log
+README*.md
+.DS_Store
+.vscode
+.idea
+tsconfig.tsbuildinfo
+bun.lock.bak

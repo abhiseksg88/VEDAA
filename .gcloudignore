@@ -1,0 +1,15 @@
+.git
+.gitignore
+.gcloudignore
+.dockerignore
+.env*
+!.env.example
+node_modules
+.next
+*.log
+*.tsbuildinfo
+.DS_Store
+.vscode
+.idea
+README*.md
+bun.lock.bak
